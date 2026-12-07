@@ -1,12 +1,3 @@
-<!-- Profile banner -->
-<p align="center">
-  <img
-    src="https://raw.githubusercontent.com/DarlysonGabriel/.github/main/profile/assets/file_000000003c24820eb57423d04e484fc9.png"
-    alt="A tabby cat illuminated by colorful prism-like light"
-    width="100%"
-  >
-</p>
-
 <h1 align="center">Darlyson Gabriel</h1>
 
 <p align="center">
