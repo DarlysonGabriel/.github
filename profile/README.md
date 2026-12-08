@@ -74,7 +74,10 @@ These projects represent the areas I currently explore: game development, develo
       <p><sub>Android • Termux • Linux • llama.cpp • GGUF</sub></p>
     </td>
     <td width="50%" valign="top">
-      <p><sub>More experiments and technical projects are listed below.</sub></p>
+      <h3><a href="https://github.com/DarlysonGabriel/Pyra-Godot-Fire-VFX">Pyra — Godot Fire VFX</a></h3>
+      <p>A Godot 4.7 3D fire VFX prototype using GPU particles, billboarded meshes, and editable material resources. It explores a semi-realistic flame, with plans for reusable fire presets and layered effects.</p>
+      <p><sub>Godot 4.7 • 3D VFX • GPU particles • Materials</sub></p>
+      <p><em>Early development — currently a single fire configuration. The repository is private.</em></p>
     </td>
   </tr>
 </table>
