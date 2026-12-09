@@ -1,3 +1,4 @@
+![img](https://github.com/DarlysonGabriel/.github/blob/main/profile/assets/6e690f59704cecaed6bd76f7d8b216f7.jpg)
 <h1 align="center">Darlyson Gabriel</h1>
 
 <p align="center">
