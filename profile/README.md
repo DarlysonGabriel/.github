@@ -33,9 +33,9 @@ I try to keep things simple and easy to understand. I don't like unnecessary com
 | Area | Technologies and interests |
 | --- | --- |
 | **Game development** | Godot Engine, GDScript, gameplay systems, UI, shaders, graphics and performance experiments |
-| **Programming** | GDScript, shell scripting, Java legacy-code exploration |
-| **Developer tools** | Git, GitHub, VSCodium, terminal-based workflows |
-| **Systems** | Linux, Arch Linux, Termux, lightweight environments |
+| **Programming** | GDScript, shell scripting, Java legacy-code exploration, Python |
+| **Developer tools** | Git, GitHub, terminal-based workflows, desktop utilities |
+| **Systems** | Linux, Arch Linux, X11, Termux, lightweight environments |
 | **AI-assisted development** | ChatGPT, Claude Code, local models with `llama.cpp` |
 
 ## Featured projects
@@ -63,9 +63,9 @@ These projects represent the areas I currently explore: game development, develo
       <p><sub>Godot 4 • GDScript • UI systems • MIT License</sub></p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/DarlysonGabriel/Game-TopDown-Test">Top-Down 2D Game Prototype</a></h3>
-      <p>A 2D top-down game experiment built with Godot and pixel-art assets. Used to explore the structure and feel of a small game project.</p>
-      <p><sub>Godot • GDScript • 2D • Pixel art</sub></p>
+      <h3><a href="https://github.com/DarlysonGabriel/Display-Atelier">Display Atelier</a></h3>
+      <p>A Python/Tkinter desktop utility for managing monitor settings through X11 and XRandR, including resolution, orientation, reflection, digital brightness, RGB gamma adjustments, and reusable `.datelier` profiles. It was developed with AI assistance for my personal notebook; its hardware and system-specific setup means it probably will not work on another user's computer without adaptation.</p>
+      <p><sub>Python • Tkinter • Linux • X11 • XRandR • AI-assisted development</sub></p>
     </td>
   </tr>
   <tr>
